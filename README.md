@@ -1,210 +1,202 @@
-<div align="center">
-
-# 👋 Hi, I'm **Amit Kumar Mehta**
-
-### 🚀 AI & Machine Learning Enthusiast | Data Scientist | Software Developer | C++ Programmer
-
-💡 *Building Intelligent Solutions with AI • Machine Learning • Data Science • Software Engineering*
-
-### 🌐 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-amitmehta0716-181717?style=for-the-badge\&logo=github)](https://github.com/amitmehta0716)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/amit-mehta-547155304/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge\&logo=leetcode)](https://leetcode.com/u/amit_mehta_/)
 
 
-</div>
+\<div align="center">
 
----
+# 👋 Hi, I'm Amit Kumar Mehta
 
-# 💫 About Me
+### 🚀 AI & Machine Learning Engineer | Software Developer | Data Scientist
 
-🎓 Pursuing **B.Tech in Artificial Intelligence & Machine Learning**
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C9A7&center=true&vCenter=true&width=750&lines=Building+Intelligent+AI+Solutions;Solving+Problems+with+C%2B%2B;Machine+Learning+%7C+Data+Science;Exploring+Software+Engineering;Turning+Ideas+into+Real+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00C9A7\&center=true\&vCenter=true\&width=750\&lines=Building+Intelligent+AI+Solutions;Solving+Problems+with+C%2B%2B;Machine+Learning+%7C+Data+Science;Exploring+Software+Engineering;Turning+Ideas+into+Real+Projects)" alt="Typing SVG" />
 
-💻 Passionate about writing clean, efficient, and scalable code.
+\<p>
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=amitmehta0176&label=Profile%20Views&color=00C9A7&style=for-the-badge](https://komarev.com/ghpvc/?username=amitmehta0176\&label=Profile%20Views\&color=00C9A7\&style=for-the-badge)" alt="Profile Views" />
+&#x20; \<img src="[https://img.shields.io/github/followers/amitmehta0176?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/amitmehta0176?label=Followers\&style=for-the-badge\&color=blue)" alt="Followers" />
+\</p>
 
-🧠 Solving **Data Structures & Algorithms** using **C++**.
+**💡 Building intelligent solutions through AI, Machine Learning, Data Science and Software Engineering.**
 
-🤖 Exploring **Artificial Intelligence, Machine Learning, Deep Learning, and Data Science**.
+[GitHub](https://github.com/amitmehta0176) • [LinkedIn](https://www.linkedin.com/in/amit-mehta-547155304/) • [LeetCode](https://leetcode.com/u/amit_mehta_/)
 
-📊 Building practical AI-powered applications that solve real-world problems.
-
-🌱 Currently learning **Advanced DSA**, **System Design**, **Backend Development**, and **Full-Stack Development**.
-
-🎯 **Career Goal:** Become a Software Engineer at a leading product-based company while building impactful AI solutions.
+\</div>
 
 ---
 
-# 🛠 Tech Stack
+## 💫 About Me
 
-## 💻 Programming Languages
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-
----
-
-## 🤖 AI • Machine Learning • Data Science
-
-* NumPy
-* Pandas
-* Scikit-Learn
-* TensorFlow
-* XGBoost
-* Matplotlib
-* Seaborn
+- 🎓 Pursuing B.Tech in **Artificial Intelligence & Machine Learning**.
+- 💻 Passionate about building efficient, scalable and impactful software.
+- 🧠 Practicing Data Structures and Algorithms using **C++**.
+- 🤖 Exploring Artificial Intelligence, Machine Learning and Deep Learning.
+- 📊 Developing real-world AI-powered applications and data-driven solutions.
+- 🌱 Currently learning Advanced DSA, Backend Development, Cloud Computing and System Design.
+- 🎯 Aspiring Software Engineer with a strong interest in AI-driven innovation.
 
 ---
 
-## 🌐 Web Development
+## 🛠️ Tech Stack & Technologies
 
-* HTML
-* CSS
-* JavaScript
-* Flask
-* Streamlit
+### 💻 Programming Languages
 
----
+\<p>
+\<img src="[https://skillicons.dev/icons?i=cpp,python,java,js,mysql](https://skillicons.dev/icons?i=cpp,python,java,js,mysql)" />
+\</p>
 
-## 🗄 Databases
+### 🤖 AI, Machine Learning & Data Science
 
-* MySQL
-* PostgreSQL
-* MongoDB
+\<p>
+\<img src="[https://skillicons.dev/icons?i=tensorflow,sklearn](https://skillicons.dev/icons?i=tensorflow,sklearn)" />
+\</p>
 
----
+`NumPy` • `Pandas` • `Scikit-learn` • `XGBoost` • `Matplotlib` • `Seaborn`
 
-## ⚙ Tools
+### 🌐 Web Development
 
-* Git
-* GitHub
-* VS Code
-* Jupyter Notebook
-* Google Colab
-* Power BI
-* Tableau
+\<p> \<img src="[https://skillicons.dev/icons?i=html,css,js,flask,streamlit](https://skillicons.dev/icons?i=html,css,js,flask,streamlit)" /> \</p>
 
----
+### 🗄️ Databases & Cloud
 
-# 🚀 Featured Projects
+\<p> \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,azure](https://skillicons.dev/icons?i=mysql,postgres,mongodb,azure)" /> \</p>
 
-## 🤖 Customer Churn Prediction
+### ⚙️ Developer Tools
 
-✔ Machine Learning-based customer churn prediction system
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,visualstudio,linux,docker,jupyter](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,linux,docker,jupyter)" />
+\</p>
 
-✔ Interactive Streamlit Dashboard
-
-✔ Feature Engineering & Model Evaluation
-
-**Tech Stack:** Python • Pandas • Scikit-learn • XGBoost • Streamlit
+`Power BI` • `Tableau` • `Google Colab` • `Jupyter Notebook`
 
 ---
 
-## 🌾 Crop Price Prediction System
+## 🚀 Featured Projects
 
-✔ AI-powered agricultural price prediction platform
+### 🌾 1. Krishi AI — Intelligent Agricultural Platform
 
-✔ Historical market data analysis
+- AI-powered agricultural price prediction and forecasting.
+- Historical agricultural market data analysis.
+- Market insights to support better farming decisions.
+- Designed around practical agricultural challenges.
 
-✔ Intelligent forecasting system
+**Tech:** Python • Machine Learning • Pandas • Streamlit
 
-**Tech Stack:** Python • Machine Learning • Streamlit
+### 🤖 2. Customer Retention Intelligence System
 
----
+- Machine Learning-based customer churn prediction.
+- Interactive Streamlit dashboard.
+- Feature engineering and model evaluation.
+- XGBoost-based predictive modelling.
 
-## 🎓 Admission Chance Predictor
+**Tech:** Python • XGBoost • Scikit-learn • SMOTE • Streamlit
 
-✔ Predicts admission probability using Machine Learning
+### ☁️ 3. CloudSim — VNF Placement Optimization
 
-✔ Interactive web application
+- Intelligent Virtual Network Function placement.
+- Optimization using evolutionary algorithms.
+- Machine Learning-assisted decision-making.
 
----
+**Tech:** Python • XGBoost • DEAP • Cloud Computing
 
-## 🚦 Smart Traffic Management System
+### 🛡️ 4. GoSecure — Smart Tourist Safety Monitoring
 
-✔ AI-based traffic congestion analysis
+- AI-powered tourist safety solution.
+- Emergency assistance and incident response.
+- Geofencing-based safety monitoring.
 
-✔ Intelligent traffic monitoring
-
----
-
-## 🛡 GoSecure — Smart Tourist Safety Monitoring System
-
-✔ AI-powered tourist safety solution
-
-✔ Emergency Assistance
-
-✔ Smart Incident Response
-
-✔ Geofencing
+**Tech:** Artificial Intelligence • Machine Learning • Software Development
 
 ---
 
-# 📈 Current Focus
+## 📊 GitHub Analytics
 
-* 🚀 LeetCode Daily Challenge
-* 📚 Advanced Data Structures & Algorithms
-* 🤖 Machine Learning Projects
-* 🧠 Deep Learning
-* ☁ Cloud Computing
-* 🏗 System Design
-* 🌍 Open Source Contributions
+\<div align="center">
 
----
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=amitmehta0176&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=amitmehta0176\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
 
-# 📊 GitHub Analytics
+\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=amitmehta0176&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=amitmehta0176\&theme=tokyonight\&hide_border=true)" />
 
-> Add these after creating your profile README.
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=amitmehta0176&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=amitmehta0176\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" />
 
-* 📈 GitHub Stats
-* 🔥 GitHub Streak
-* 🏆 GitHub Trophies
-* 📊 Most Used Languages
-* 📉 Contribution Graph
+\</div>
 
----
+### 🏆 GitHub Trophies
 
-# 🎯 2026 Goals
+\<div align="center">
 
-* ✅ Solve 1000+ DSA Problems
-* ✅ Build Production-Level AI Projects
-* ✅ Contribute to Open Source
-* ✅ Master Backend Development
-* ✅ Strengthen System Design
-* ✅ Secure a Software Engineering Internship
+\<img src="[https://github-profile-trophy.vercel.app/?username=amitmehta0176&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4](https://github-profile-trophy.vercel.app/?username=amitmehta0176\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=4)" width="100%" />
+
+\</div>
+
+### 📈 Contribution Activity
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=amitmehta0176&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=amitmehta0176\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" />
+
+\</div>
 
 ---
 
-# 🌟 Fun Fact
+## 🎯 2026 Goals
 
-> 💡 *"Consistency beats intensity. Every commit, every project, and every solved problem is a step toward becoming a better engineer."*
-
----
-
-# 📫 Let's Connect
-
-🐙 **GitHub:** https://github.com/amitmehta0716
-
-💼 **LinkedIn:** https://www.linkedin.com/in/amit-mehta-547155304/
-
-💻 **LeetCode:** https://leetcode.com/u/amit_mehta_/
-
-🟢 **GeeksforGeeks:** https://www.geeksforgeeks.org/profile/amitmeh3qxc
-
-🟩 **HackerRank:** https://www.hackerrank.com/profile/amitmehta0716
-
-📧 **Email:** amitmehta0716@gmail.com
+- [ ] Solve 1,000+ DSA problems.
+- [ ] Build production-level AI/ML projects.
+- [ ] Contribute to Open Source.
+- [ ] Master Backend Development.
+- [ ] Strengthen System Design fundamentals.
+- [ ] Secure a Software Engineering Internship.
+- [ ] Explore Cloud Computing and scalable applications.
 
 ---
 
-<div align="center">
+## 💻 Competitive Programming
 
-### ⭐ Thank you for visiting my profile!
+\<div align="center">
 
-**If you like my work, consider ⭐ starring a repository and connecting with me.**
+\<a href="[https://leetcode.com/u/amit_mehta\_/](https://leetcode.com/u/amit_mehta_/)">
+\<img src="[https://leetcard.jacoblin.cool/amit_mehta\_?theme=dark&font=Fira+Code&ext=heatmap](https://leetcard.jacoblin.cool/amit_mehta_?theme=dark\&font=Fira+Code\&ext=heatmap)" width="90%" />
+\</a>
 
-🚀 *Always Learning • Always Building • Always Improving*
+\</div>
 
-</div>
+---
+
+## 🌟 Developer Mindset
+
+\<div align="center">
+
+### 💡 "Consistency beats intensity."
+
+*Every commit, every project, and every solved problem is a step toward becoming a better engineer.*
+
+🚀 Always Learning • Always Building • Always Improving
+
+\</div>
+
+---
+
+## 📫 Let's Connect
+
+\<div align="center">
+
+\<a href="[https://github.com/amitmehta0176](https://github.com/amitmehta0176)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+
+\<a href="[https://www.linkedin.com/in/amit-mehta-547155304/](https://www.linkedin.com/in/amit-mehta-547155304/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+
+\<a href="[https://leetcode.com/u/amit_mehta\_/](https://leetcode.com/u/amit_mehta_/)"> \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" /> \</a>
+
+\<a href="[https://www.hackerrank.com/profile/amitmehta0716](https://www.hackerrank.com/profile/amitmehta0716)">
+\<img src="[https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)" />
+\</a>
+
+\<a href="[https://www.geeksforgeeks.org/profile/amitmeh3qxc](https://www.geeksforgeeks.org/profile/amitmeh3qxc)">
+\<img src="[https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge\&logo=geeksforgeeks\&logoColor=white)" />
+\</a>
+
+\<a href="mailto\:amitmehta0716\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
+
+\<br/>\<br/>
+
+⭐ Thanks for visiting my profile!
+
+\</div>
