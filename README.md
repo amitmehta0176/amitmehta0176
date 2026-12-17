@@ -1,3 +1,12 @@
+<div align="center">
+
+<img src=".github-banner.png" width="100%" alt="Amit Kumar Mehta GitHub Banner"/>
+
+</div>
+
+---
+
+
 👋 Hi, I'm Amit Kumar Mehta
 🚀 AI & Machine Learning Enthusiast | Data Scientist | Software Developer | C++ Programmer
 💡 Building Intelligent Solutions with AI • Machine Learning • Data Science • Software Engineering
